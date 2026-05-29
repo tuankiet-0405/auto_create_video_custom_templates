@@ -9,18 +9,21 @@
     },
     "channel": "Công nghệ 24h"
   },
-  "voice": { "provider": "lucylab", "voiceId": "${VIETNAMESE_VOICEID}", "speed": 1.0 },
+  "voice": {
+    "provider": "lucylab",
+    "voiceId": "${VIETNAMESE_VOICEID}",
+    "speed": 1.0
+  },
   "scenes": [
     {
       "id": "hook",
       "type": "hook",
       "voiceText": "Apple vừa ra mắt iPhone 17 với camera hai trăm megapixel.",
       "templateData": {
-        "template": "hook",
+        "template": "hook-cinematic",
+        "eyebrow": "Tin công nghệ hôm nay",
         "headline": "iPhone 17",
-        "subhead": "Camera 200MP!",
-        "bgSrc": "$source.image",
-        "kenBurns": "zoom-in"
+        "subhead": "Camera 200MP!"
       }
     },
     {
@@ -28,10 +31,14 @@
       "type": "body",
       "voiceText": "Theo Apple, máy được trang bị cảm biến hoàn toàn mới có khả năng zoom quang học gấp mười lần.",
       "templateData": {
-        "template": "stat-hero",
-        "value": "200MP",
-        "label": "Cảm biến mới",
-        "context": "Zoom quang học 10x"
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học 10x",
+        "statValue": "200",
+        "statSup": "MP",
+        "statUnit": "Cảm biến mới",
+        "headline": "Độ phân giải siêu cao"
       }
     },
     {
@@ -39,10 +46,15 @@
       "type": "body",
       "voiceText": "Pin được nâng cấp lên năm nghìn miliampe giờ, tăng ba mươi phần trăm so với đời cũ.",
       "templateData": {
-        "template": "feature-list",
+        "template": "list",
+        "tag": "Tính năng",
         "title": "Nâng cấp lớn",
-        "bullets": ["Pin 5000mAh", "Tăng 30% so đời cũ", "Sạc nhanh 65W"],
-        "icon": "spark"
+        "items": [
+          "Pin 5000mAh",
+          "Tăng 30% so đời cũ",
+          "Sạc nhanh 65W"
+        ],
+        "source": "Apple Inc."
       }
     },
     {

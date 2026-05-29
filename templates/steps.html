@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Template: STEPS</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="scene wrap" data-layout="steps">
+    <div class="label">16 — STEPS · Process / How-To — Numbered Steps</div>
+    <div class="frame">
+      <div class="grain"></div>
+      <div class="sg-diag-blue"></div>
+      <div class="sg-diag-gold"></div>
+      <svg class="sg-star" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="50,5 61,35 95,35 68,57 79,91 50,70 21,91 32,57 5,35 39,35" fill="#1d4ed8" />
+      </svg>
+      <div class="sg-grid"></div>
+
+      <div class="top-bar">
+        <img class="brand-logo" src="../assets/logo-saoviet.png" alt="Sao Viet">
+        <span class="step-count-badge">4 BƯỚC</span>
+      </div>
+
+      <div class="header">
+        <div class="steps-tag">Hướng dẫn</div>
+        <div class="steps-title">Cách deploy một app<br>lên production chỉ trong 10 phút</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="steps-list">
+        <div class="step-item">
+          <div class="step-num-col">
+            <div class="step-num">1</div>
+          </div>
+          <div class="step-body">
+            <div class="step-action">Clone &amp; cài dependencies</div>
+            <div class="step-desc">git clone + npm install — môi trường sẵn sàng trong 2 phút</div>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num-col">
+            <div class="step-num">2</div>
+          </div>
+          <div class="step-body">
+            <div class="step-action">Cấu hình biến môi trường</div>
+            <div class="step-desc">Copy .env.example → .env, điền API keys và database URL</div>
+          </div>
+        </div>
+
+        <div class="step-item active">
+          <div class="step-num-col">
+            <div class="step-num">3</div>
+          </div>
+          <div class="step-body">
+            <div class="step-action">Push lên Vercel / Railway</div>
+            <div class="step-desc">Kết nối GitHub repo — tự động build và deploy</div>
+            <span class="step-tag-inline">auto-deploy ✓</span>
+          </div>
+        </div>
+
+        <div class="step-item">
+          <div class="step-num-col">
+            <div class="step-num">4</div>
+          </div>
+          <div class="step-body">
+            <div class="step-action">Kiểm tra &amp; set domain</div>
+            <div class="step-desc">Verify health check, map custom domain nếu cần</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span class="prog-text">Tiến độ</span>
+          <span class="prog-frac">Bước 3 / 4</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" style="width:75%"></div>
+        </div>
+      </div>
+
+      <div class="subtitle-zone"></div>
+      <div class="subtitle-demo">
+        <div class="sub-line">
+          <span class="sub-word">Bước</span>
+          <span class="sub-word hl">3</span>
+          <span class="sub-word active">—</span>
+          <span class="sub-word active">push lên</span>
+          <span class="sub-word hl">Vercel</span>
+        </div>
+      </div>
+      <div class="bottom-bar"></div>
+    </div>
+  </div>
+</body>
+
+</html>

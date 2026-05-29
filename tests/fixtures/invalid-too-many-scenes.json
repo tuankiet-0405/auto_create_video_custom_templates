@@ -19,61 +19,207 @@
       "id": "hook",
       "type": "hook",
       "voiceText": "Apple vừa ra mắt iPhone 17.",
-      "templateData": { "template": "hook", "headline": "iPhone 17", "subhead": "Camera 200MP!" }
+      "templateData": {
+        "template": "hook-cinematic",
+        "eyebrow": "Tin công nghệ",
+        "headline": "iPhone 17",
+        "subhead": "Camera 200MP!"
+      }
     },
     {
       "id": "body-1",
       "type": "body",
       "voiceText": "Cảm biến mới zoom 10x.",
-      "templateData": { "template": "stat-hero", "value": "200MP", "label": "Cảm biến mới" }
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "200",
+        "statSup": "MP",
+        "statUnit": "Cảm biến mới",
+        "headline": "Chi tiết thiết bị"
+      }
     },
     {
       "id": "body-2",
       "type": "body",
       "voiceText": "Pin 5000mAh.",
-      "templateData": { "template": "feature-list", "title": "Pin", "bullets": ["5000mAh"] }
+      "templateData": {
+        "template": "list",
+        "tag": "Danh sách",
+        "title": "Pin",
+        "items": [
+          "5000mAh"
+        ],
+        "source": "Apple Inc."
+      }
     },
     {
       "id": "body-3",
       "type": "body",
       "voiceText": "Giá từ 21 triệu.",
-      "templateData": { "template": "callout", "statement": "Giá từ 21 triệu đồng." }
+      "templateData": {
+        "template": "callout",
+        "statement": "Giá từ 21 triệu đồng."
+      }
     },
     {
       "id": "body-4",
       "type": "body",
       "voiceText": "Màn hình OLED.",
-      "templateData": { "template": "comparison", "left": { "label": "iPhone 17", "value": "OLED", "color": "cyan" }, "right": { "label": "Android", "value": "LCD", "color": "purple", "winner": false } }
+      "templateData": {
+        "template": "comparison",
+        "left": {
+          "label": "iPhone 17",
+          "value": "OLED",
+          "color": "cyan"
+        },
+        "right": {
+          "label": "Android",
+          "value": "LCD",
+          "color": "purple",
+          "winner": false
+        }
+      }
     },
     {
       "id": "body-5",
       "type": "body",
       "voiceText": "Camera trước 12MP.",
-      "templateData": { "template": "stat-hero", "value": "12MP", "label": "Camera trước" }
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "12",
+        "statSup": "MP",
+        "statUnit": "Camera trước",
+        "headline": "Chi tiết thiết bị"
+      }
     },
     {
       "id": "body-6",
       "type": "body",
       "voiceText": "Chip A19.",
-      "templateData": { "template": "callout", "statement": "Chip A19 mạnh nhất từ trước đến nay." }
+      "templateData": {
+        "template": "callout",
+        "statement": "Chip A19 mạnh nhất từ trước đến nay."
+      }
     },
     {
       "id": "body-7",
       "type": "body",
       "voiceText": "Màu mới.",
-      "templateData": { "template": "feature-list", "title": "Màu sắc", "bullets": ["Titanium", "Đen", "Trắng"] }
+      "templateData": {
+        "template": "list",
+        "tag": "Danh sách",
+        "title": "Màu sắc",
+        "items": [
+          "Titanium",
+          "Đen",
+          "Trắng"
+        ],
+        "source": "Apple Inc."
+      }
     },
     {
       "id": "body-8",
       "type": "body",
       "voiceText": "Dung lượng 256GB.",
-      "templateData": { "template": "stat-hero", "value": "256GB", "label": "Dung lượng" }
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "256",
+        "statSup": "GB",
+        "statUnit": "Dung lượng",
+        "headline": "Chi tiết thiết bị"
+      }
+    },
+    {
+      "id": "body-8",
+      "type": "body",
+      "voiceText": "Dung lượng 256GB.",
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "256",
+        "statSup": "GB",
+        "statUnit": "Dung lượng",
+        "headline": "Chi tiết thiết bị"
+      }
+    },
+    {
+      "id": "body-9",
+      "type": "body",
+      "voiceText": "Sạc nhanh.",
+      "templateData": {
+        "template": "callout",
+        "statement": "Sạc nhanh 45W, đầy pin trong 30 phút."
+      }
+    },
+    {
+      "id": "body-10",
+      "type": "body",
+      "voiceText": "Face ID mới.",
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "3",
+        "statSup": "D",
+        "statUnit": "Face ID thế hệ mới",
+        "headline": "Chi tiết thiết bị"
+      }
+    },
+    {
+      "id": "body-11",
+      "type": "body",
+      "voiceText": "Kính cường lực.",
+      "templateData": {
+        "template": "callout",
+        "statement": "Kính Ceramic Shield thế hệ mới, cứng nhất từ trước đến nay."
+      }
+    },
+    {
+      "id": "body-12",
+      "type": "body",
+      "voiceText": "Chống nước.",
+      "templateData": {
+        "template": "hook-stat",
+        "catIcon": "📊",
+        "catLabel": "Thông số",
+        "ctxLabel": "Zoom quang học",
+        "statValue": "68",
+        "statSup": "IP",
+        "statUnit": "Chống nước",
+        "headline": "Chi tiết thiết bị"
+      }
+    },
+    {
+      "id": "body-13",
+      "type": "body",
+      "voiceText": "Màn hình ProMotion.",
+      "templateData": {
+        "template": "callout",
+        "statement": "ProMotion 120Hz — mượt nhất trong lịch sử iPhone."
+      }
     },
     {
       "id": "outro",
       "type": "outro",
       "voiceText": "Theo dõi Công nghệ 24h.",
-      "templateData": { "template": "outro", "ctaTop": "Theo dõi ngay", "channelName": "Công nghệ 24h", "source": "vnexpress.net" }
+      "templateData": {
+        "template": "outro",
+        "ctaTop": "Theo dõi ngay",
+        "channelName": "Công nghệ 24h",
+        "source": "vnexpress.net"
+      }
     }
   ]
 }

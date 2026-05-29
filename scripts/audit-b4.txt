@@ -1,0 +1,103 @@
+﻿
+======================================================================
+[TECH-BENCHMARK]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#818cf8 0%,#22c55e 33%,#f59e0b 66%,#ef4444 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(6,6,14,.98) 30%,#0c0c0f 100%)
+  missing hex  : ['#4338ca', '#a5b4fc', '#e0e7ff', '#eef2ff']
+  Key elements:
+    .bench-tag: color:#818cf8
+
+======================================================================
+[TECH-MODEL]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#a855f7 0%,#6366f1 33%,#06b6d4 66%,#22c55e 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30%,#0c0c0f 100%)
+  missing hex  : ['#f5f3ff']
+  Key elements:
+
+======================================================================
+[TECH-RELEASE]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#fbbf24 0%,#f59e0b 25%,#a855f7 75%,#6366f1 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,6,12,.98) 30%,#0c0c0f 100%)
+  missing hex  : ['#14532d', '#15803d', '#166534', '#16a34a', '#4338ca', '#4ade80', '#c2410c', '#dcfce7', '#f0fdf4']
+  Key elements:
+    .version-badge: color:#15803d !important | bg:rgba(22,163,74,.1) !important | border:rgba(22,163,74,.3)
+
+======================================================================
+[TECH-REPO]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#22c55e 0%,#3b82f6 33%,#8b5cf6 66%,#f59e0b 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,10,8,.98) 30%,#0a0f0a 100%)
+  missing hex  : ['#334155', '#64748b', '#94a3b8', '#f1f5f9', '#f8fafc']
+  Key elements:
+    .repo-name: color:#22c55e
+    .gh-star-btn: color:rgba(255,255,255,.7) | bg:#21262d | border:#30363d
+
+======================================================================
+[TERMINAL]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#22c55e 0%,#06b6d4 33%,#a855f7 66%,#f59e0b 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(6,10,6,.98) 30%,#0a0f0a 100%)
+  missing hex  : ['#0369a1', '#0c1a2e', '#0c4a6e', '#0ea5e9', '#172a45', '#38bdf8', '#67e8f9']
+  Key elements:
+    .tterm-titlebar: bg:#1e293b !important
+    .tterm-cmd: color:#22c55e !important
+    .tterm-out-success: color:#86efac !important
+
+======================================================================
+[TIMELINE]
+  frame BG     : background:linear-gradient(160deg,#ffffff 0%,#eff6ff 45%,#dbeafe 100%)
+  sg-diag-blue : background:linear-gradient(135deg,#1e3a8a 0%,#1d4ed8 55%,#3b82f6 100%)
+  sg-diag-gold : background:linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#1e3a8a 0%,#1d4ed8 35%,#3b82f6 65%,#f59e0b 100%)
+  subtitle-zone: background:linear-gradient(180deg,transparent,rgba(239,246,255,.96) 38%,#dbeafe 100%)
+  missing hex  : ['#eff6ff']
+  Key elements:
+
+======================================================================
+[VERDICT]
+  frame BG     : background:linear-gradient(160deg,#ffffff 0%,#fff1f2 45%,#ffe4e6 100%)
+  sg-diag-blue : NOT FOUND
+  sg-diag-gold : background:linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#9f1239 0%,#be123c 35%,#e11d48 65%,#f59e0b 100%)
+  subtitle-zone: background:linear-gradient(180deg,transparent,rgba(255,241,242,.96) 38%,#ffe4e6 100%)
+  missing hex  : ['#fff1f2']
+  Key elements:
+
+======================================================================
+[VIDEO-SHOWCASE]
+  frame BG     : background: #08080e
+  sg-diag-blue : background:linear-gradient(135deg,#1d4ed8 0%,#3b82f6 60%,transparent 100%)
+  sg-diag-gold : background:linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#ef4444 0%,#f97316 40%,#818cf8 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,8,14,.98) 30%,#08080e 100%)
+  missing hex  : ['#08080e', '#0a0a0f', '#1a0a1a']
+  Key elements:
+    .vs-tag: color:#ef4444
+    .vs-title: color:#fff
+    .play-ring: bg:rgba(0,0,0,.45) | border:rgba(255,255,255,.25)
+    .duration-badge: color:rgba(255,255,255,.7) | bg:rgba(0,0,0,.75)
+
+======================================================================
+[VIDEO-SHOWCASE-B2]
+  frame BG     : background: linear-gradient(160deg, #ffffff 0%, #dbeafe 40%, #bfdbfe 100%)
+  sg-diag-blue : NOT FOUND
+  sg-diag-gold : NOT FOUND
+  bottom-bar   : background:linear-gradient(90deg,#1d4ed8 0%,#3b82f6 40%,#f59e0b 70%,#fcd34d 100%)
+  subtitle-zone: NOT FOUND
+  missing hex  : ['#e8f0fe']
+  Key elements:
+    .vs-tag: color:#fff | bg:#1d4ed8
+    .title-underline: bg:linear-gradient(90deg,#f59e0b,#fcd34d)

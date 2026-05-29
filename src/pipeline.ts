@@ -6,9 +6,13 @@ import { ScriptSchema, type Script } from "./render/script-schema.js";
 import { loadConfig } from "./config.js";
 import { createTtsClient } from "./tts/tts-client.js";
 import { fetchImage } from "./assets/image-fetcher.js";
+import { takeScreenshot } from "./assets/screenshot-taker.js";
 import { getDurationSec, concatWithSilence, mixSfxOntoVoice, type SfxMixSpec } from "./assets/audio-tools.js";
 import { indexSfxLibrary, pickSfxForScene, defaultPlayback } from "./assets/sfx-selector.js";
 import { existsSync } from "node:fs";
+
+import { parsePhoneticMappings } from "./utils/phonetic-parser.js";
+import { parseSrtToWords, applyPhoneticMappings } from "./assets/srt/srt-parser.js";
 import { composeHtml } from "./render/html-composer.js";
 import { renderWithHyperframes } from "./render/hyperframes-runner.js";
 import { log } from "./utils/logger.js";
@@ -17,6 +21,13 @@ const TOTAL_STEPS = 8;
 const DURATION_MIN_SEC = 48;
 const DURATION_MAX_SEC = 72;
 const SCENE_GAP_SEC = 0.3;
+
+/** Templates that require a Puppeteer screenshot of the source URL. */
+const IMG_TEMPLATES = new Set([
+  "img-evidence", "img-witness", "img-anchor",
+  // Tech templates: optional screenshotUrl — only shoot when provided
+  "tech-repo", "tech-benchmark", "tech-release", "tech-model",
+]);
 /**
  * Extra seconds added to the outro scene visual duration AFTER the voice ends.
  * Gives the TikTok follow card time to be read by the viewer (otherwise the
@@ -26,7 +37,7 @@ const SCENE_GAP_SEC = 0.3;
 const OUTRO_HOLD_SEC = 3;
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const TPL_DIR = join(__dirname, "render", "templates");
+const TPL_DIR = join(__dirname, "../templates");
 /** Path to the SFX library (relative to project root) */
 const SFX_DIR = join(__dirname, "..", "assets", "sfx");
 
@@ -59,10 +70,34 @@ export async function runPipeline(scriptPath: string): Promise<void> {
   const fullText = script.scenes.map((s) => s.voiceText).join("\n\n");
   await writeFile(join(outputDir, "script.txt"), fullText);
 
-  // STEP 3 + 4 in parallel
-  log.step(3, TOTAL_STEPS, "Fetch og:image (parallel) + Step 4 TTS");
+  // STEP 3 + 4 in parallel: og:image fetch + screenshot (if needed) + TTS
+  log.step(3, TOTAL_STEPS, "Fetch og:image + screenshot (parallel) + Step 4 TTS");
   const imgPath = join(outputDir, "images", "bg.jpg");
   const imgPromise = fetchImage(script.metadata.source.image, imgPath);
+
+  // Screenshots: one per img-* scene, taken in parallel with TTS.
+  // Each scene may override the URL via templateData.screenshotUrl;
+  // otherwise falls back to script.metadata.source.url.
+  const imgScenes = script.scenes.filter((s) =>
+    IMG_TEMPLATES.has(s.templateData.template)
+  );
+  const screenshotJobs = imgScenes.flatMap((scene) => {
+    const td = scene.templateData as { screenshotUrl?: string };
+    const isTechTemplate = scene.templateData.template.startsWith("tech-");
+    // img-* scenes: fall back to source.url if no screenshotUrl
+    // tech-* scenes: only shoot if screenshotUrl explicitly provided
+    const url = isTechTemplate
+      ? td.screenshotUrl          // undefined → skip (filtered below)
+      : (td.screenshotUrl ?? script.metadata.source.url);
+    if (!url) return [];          // tech template without screenshotUrl → no screenshot
+    const outPath = join(outputDir, "images", `screenshot-${scene.id}.jpg`);
+    return [{ sceneId: scene.id, url, outPath }];
+  });
+  const screenshotLimit = pLimit(2);   // max 2 Puppeteer browsers at once (~400-800MB RAM)
+  const screenshotPromises = screenshotJobs.map((job) =>
+    screenshotLimit(() => takeScreenshot(job.url, job.outPath))
+      .then((r) => ({ ...r, sceneId: job.sceneId, relPath: `images/screenshot-${job.sceneId}.jpg` }))
+  );
 
   // STEP 4
   const ttsClient = createTtsClient(cfg);
@@ -80,22 +115,29 @@ export async function runPipeline(scriptPath: string): Promise<void> {
       // IDEMPOTENT: skip TTS if voice file already exists.
       // To force re-TTS for a scene, delete its mp3 file before running.
       // This saves API quota when only some scenes' voiceText changed.
+      const parsed = parsePhoneticMappings(scene.voiceText);
+
       if (existsSync(out)) {
         const dur = await getDurationSec(out);
         log.info(`  scene ${scene.id}: REUSE existing mp3 (${dur.toFixed(2)}s) — delete to force re-TTS`);
-        return { id: scene.id, path: out, durationSec: dur };
+        let words = parseSrtToWords(srtOut, 0);
+        words = applyPhoneticMappings(words, parsed.mappings);
+        return { id: scene.id, path: out, durationSec: dur, srtOut, words };
       }
 
-      log.info(`  TTS scene ${scene.id} (${scene.voiceText.length} chars)...`);
-      await ttsClient.generate(scene.voiceText, out, srtOut);
+      log.info(`  TTS scene ${scene.id} (${parsed.ttsText.length} chars)...`);
+      await ttsClient.generate(parsed.ttsText, out, srtOut);
       const dur = await getDurationSec(out);
       log.info(`  scene ${scene.id}: ${dur.toFixed(2)}s`);
-      return { id: scene.id, path: out, durationSec: dur };
+      let words = parseSrtToWords(srtOut, 0);
+      words = applyPhoneticMappings(words, parsed.mappings);
+      return { id: scene.id, path: out, durationSec: dur, srtOut, words };
     }),
   );
 
-  const [imgResult, sceneAudio] = await Promise.all([
+  const [imgResult, screenshotResults, sceneAudio] = await Promise.all([
     imgPromise,
+    Promise.all(screenshotPromises),
     Promise.all(sceneAudioPromises),
   ]);
 
@@ -104,6 +146,43 @@ export async function runPipeline(scriptPath: string): Promise<void> {
     bgImageRelPath = "images/bg.jpg";
   } else {
     log.warn(`Background image fetch failed: ${imgResult.reason} → using gradient fallback`);
+  }
+
+  const screenshotMap = new Map<string, string | null>();
+  for (const r of screenshotResults) {
+    if (r.success) {
+      log.info(`  Screenshot [${r.sceneId}]: ${r.relPath}`);
+      screenshotMap.set(r.sceneId, r.relPath);
+    } else {
+      log.warn(`  Screenshot [${r.sceneId}] failed: ${(r as any).reason} → using fallback UI`);
+      screenshotMap.set(r.sceneId, null);
+    }
+  }
+
+  // Copy video-showcase clips into outputDir/clips/ so HyperFrames can serve them.
+  // User supplies videoFile as an absolute path in the JSON; pipeline normalises it
+  // to a relative path ("clips/<basename>") after copying.
+  const videoScenes = script.scenes.filter(
+    (s) => s.templateData.template === "video-showcase-b2"
+  );
+  if (videoScenes.length > 0) {
+    const clipsDir = join(outputDir, "clips");
+    await mkdir(clipsDir, { recursive: true });
+    for (const scene of videoScenes) {
+      const td = scene.templateData as { videoFile: string };
+      const srcAbs = td.videoFile;
+      const destName = basename(srcAbs);
+      const destAbs = join(clipsDir, destName);
+      const relPath = `clips/${destName}`;
+      if (!existsSync(destAbs)) {
+        await copyFile(srcAbs, destAbs);
+        log.info(`  Video clip [${scene.id}]: copied ${destName} → ${relPath}`);
+      } else {
+        log.info(`  Video clip [${scene.id}]: REUSE ${relPath}`);
+      }
+      // Patch in-memory so html-composer sees the relative path
+      td.videoFile = relPath;
+    }
   }
 
   // STEP 5
@@ -205,10 +284,14 @@ export async function runPipeline(scriptPath: string): Promise<void> {
 
   const html = composeHtml({
     script,
-    sceneAudio: sceneAudio.map((a) => ({ id: a.id, durationSec: a.durationSec })),
+    sceneAudio: sceneAudio.map((a) => {
+      return { id: a.id, durationSec: a.durationSec, words: a.words };
+    }),
     gapSec: SCENE_GAP_SEC,
     bgImageRelPath,
     audioRelPath: "voice.mp3",
+    screenshotMap,
+    sourceDomain: script.metadata.source.domain,
     tiktok: cfg.tiktok,
     tiktokAvatarRelPath: ttAvatarFile,
     outroHoldSec: OUTRO_HOLD_SEC,
@@ -226,9 +309,19 @@ export async function runPipeline(scriptPath: string): Promise<void> {
     createdAt: new Date().toISOString(),
   }, null, 2));
 
-  // Copy templates next to the index.html so relative paths resolve
+  // Copy template core files
   await copyFile(join(TPL_DIR, "styles.css"),    join(outputDir, "styles.css"));
   await copyFile(join(TPL_DIR, "animations.js"), join(outputDir, "animations.js"));
+  // Copy assets folder (logo, etc.) to outputDir so relative paths work in index.html
+  const assetsSrc = join(__dirname, "..", "assets");
+  const assetsDest = join(outputDir, "assets");
+  if (existsSync(assetsSrc)) {
+    await mkdir(assetsDest, { recursive: true });
+    // Copy logo specifically as it is critical for branding
+    if (existsSync(join(assetsSrc, "logo-saoviet.png"))) {
+      await copyFile(join(assetsSrc, "logo-saoviet.png"), join(assetsDest, "logo-saoviet.png"));
+    }
+  }
 
   // STEP 7
   log.step(7, TOTAL_STEPS, "Render with hyperframes");

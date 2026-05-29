@@ -10,12 +10,14 @@ import { ScriptSchema } from "./src/render/script-schema.js";
 import { loadConfig } from "./src/config.js";
 import { getDurationSec, concatWithSilence, mixSfxOntoVoice, type SfxMixSpec } from "./src/assets/audio-tools.js";
 import { indexSfxLibrary, pickSfxForScene, defaultPlayback } from "./src/assets/sfx-selector.js";
+import { parseSrtToWords, applyPhoneticMappings } from "./src/assets/srt/srt-parser.js";
+import { parsePhoneticMappings } from "./src/utils/phonetic-parser.js";
 import { existsSync } from "node:fs";
 import { composeHtml } from "./src/render/html-composer.js";
 import { renderWithHyperframes } from "./src/render/hyperframes-runner.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const TPL_DIR = join(__dirname, "src", "render", "templates");
+const TPL_DIR = join(__dirname, "templates");
 const SFX_DIR = join(__dirname, "assets", "sfx");
 const SCENE_GAP_SEC = 0.3;
 
@@ -42,13 +44,20 @@ async function main() {
   }
   const script = ScriptSchema.parse(raw);
 
-  // Probe per-scene durations from existing voice files
+  // Probe per-scene durations from existing voice files + load SRT word timings
   const sceneAudio = await Promise.all(
     script.scenes.map(async (s) => {
-      const path = join(outputDir, "voice", `scene-${s.id}.mp3`);
-      const dur = await getDurationSec(path);
+      const mp3Path = join(outputDir, "voice", `scene-${s.id}.mp3`);
+      const srtPath = join(outputDir, "voice", `scene-${s.id}.srt`);
+      const dur = await getDurationSec(mp3Path);
       console.log(`  scene ${s.id}: ${dur.toFixed(2)}s`);
-      return { id: s.id, path, durationSec: dur };
+      // Load word timings from SRT (offset=0: timings are scene-relative, animations.js adds start)
+      let words = parseSrtToWords(srtPath, 0);
+      const parsed = parsePhoneticMappings(s.voiceText);
+      words = applyPhoneticMappings(words, parsed.mappings);
+      
+      if (words.length > 0) console.log(`  scene ${s.id}: ${words.length} word timings loaded`);
+      return { id: s.id, path: mp3Path, durationSec: dur, words };
     })
   );
 
@@ -118,17 +127,58 @@ async function main() {
   // Always re-copy in case bundled was updated
   await copyFile(bundledAvatar, ttAvatarOut);
 
+  // Copy assets directory for branding (logos, etc.)
+  const assetsSourceDir = join(__dirname, "assets");
+  const assetsDestDir = join(outputDir, "assets");
+  if (!existsSync(assetsDestDir)) {
+    const { mkdir } = await import("node:fs/promises");
+    await mkdir(assetsDestDir, { recursive: true });
+  }
+  const { readdir } = await import("node:fs/promises");
+  const assets = await readdir(assetsSourceDir);
+  for (const asset of assets) {
+    const src = join(assetsSourceDir, asset);
+    const dest = join(assetsDestDir, asset);
+    if (existsSync(src) && !src.includes("sfx")) { // Skip sfx dir if nested
+      const stats = await import("node:fs");
+      if (stats.lstatSync(src).isFile()) {
+        await copyFile(src, dest);
+      }
+    }
+  }
+
+  // Build screenshot map from existing per-scene screenshot files
+  const IMG_TEMPLATES = new Set(["img-evidence", "img-witness", "img-anchor"]);
+  const screenshotMap = new Map<string, string | null>();
+  for (const scene of script.scenes) {
+    if (scene.templateData.template === "video-showcase-b2") {
+      const td = scene.templateData as any;
+      if (td.videoFile) {
+        td.videoFile = `clips/${basename(td.videoFile)}`;
+      }
+    }
+    
+    if (!IMG_TEMPLATES.has(scene.templateData.template)) continue;
+    const relPath = `images/screenshot-${scene.id}.jpg`;
+    const absPath = join(outputDir, relPath);
+    screenshotMap.set(scene.id, existsSync(absPath) ? relPath : null);
+    console.log(`  screenshot [${scene.id}]: ${existsSync(absPath) ? relPath : "(missing — fallback)"}`);
+  }
+
   // Compose HTML
   const html = composeHtml({
     script,
-    sceneAudio: sceneAudio.map((a) => ({ id: a.id, durationSec: a.durationSec })),
+    sceneAudio: sceneAudio.map((a) => ({ id: a.id, durationSec: a.durationSec, words: a.words })),
     gapSec: SCENE_GAP_SEC,
     bgImageRelPath,
+    screenshotMap,
+    sourceDomain: script.metadata.source.domain,
     audioRelPath: "voice.mp3",
     tiktok: cfg.tiktok,
     tiktokAvatarRelPath: ttAvatarFile,
     outroHoldSec: 3,
   });
+
   await writeFile(join(outputDir, "index.html"), html);
   await writeFile(join(outputDir, "hyperframes.json"), JSON.stringify(HYPERFRAMES_CONFIG, null, 2));
   await writeFile(join(outputDir, "meta.json"), JSON.stringify({
@@ -138,7 +188,6 @@ async function main() {
   }, null, 2));
   await copyFile(join(TPL_DIR, "styles.css"),    join(outputDir, "styles.css"));
   await copyFile(join(TPL_DIR, "animations.js"), join(outputDir, "animations.js"));
-
   // Render
   const videoPath = join(outputDir, "video.mp4");
   await renderWithHyperframes({ compositionDir: outputDir, outputPath: videoPath });

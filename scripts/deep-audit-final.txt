@@ -1,0 +1,317 @@
+﻿================================================================================
+DEEP COLOR AUDIT ΓÇö Template HTML vs styles.css [data-layout] overrides
+================================================================================
+
+[CALLOUT] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #dc2626 0%, #ef4444 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #dc2626 0%, #ef4444 60%, transparent)
+  Γ¥î .sg-diag-gold background:
+     TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+     EFFECTIVE: linear-gradient(135deg, transparent 0%, #f97316 60%, #fb923c 100%)
+     (global=linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 10, scoped=linear-gradient(135deg, transparent 0%, #f97316 60%, #fb923c)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[CLOSE] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-blue background: matches
+  Γ£à .sg-diag-gold background: matches
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ£à .top-bar background: matches
+
+[HEADLINE] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #c2410c 0%, #ea580c 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #c2410c 0%, #ea580c 60%, transparent)
+  Γ¥î .sg-diag-gold background:
+     TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+     EFFECTIVE: linear-gradient(135deg, transparent 0%, #f97316 60%, #fb923c 100%)
+     (global=linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 10, scoped=linear-gradient(135deg, transparent 0%, #f97316 60%, #fb923c)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[HOOK-CINEMATIC] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  ΓÜá∩╕Å  .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     CSS      : NOT DEFINED (no global or scoped rule)
+
+[HOOK-QUESTION] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #8b5cf6 0%, #a855f7 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #8b5cf6 0%, #a855f7 60%, transparent)
+
+[HOOK-STAT-PUNCH] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  ΓÜá∩╕Å  .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     CSS      : NOT DEFINED (no global or scoped rule)
+  ΓÜá∩╕Å  .top-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b 0%, #ef4444 35%, #8b5cf6 65%, #22c55e 100%)
+     CSS      : NOT DEFINED (no global or scoped rule)
+
+[IMG-ANCHOR] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #0f766e 0%, #14b8a6 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #0f766e 0%, #14b8a6 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b 0%, #ef4444 33%, #8b5cf6 66%, #22c55e 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(8,6,16,.98) 30%, #0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[IMG-EVIDENCE] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #be123c 0%, #f43f5e 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #be123c 0%, #f43f5e 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[IMG-WITNESS] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #b45309 0%, #d97706 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #b45309 0%, #d97706 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg, transparent 0%, rgba(0,0,0,.85) 50%, #0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[LIST] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #0891b2 0%, #22d3ee 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #0891b2 0%, #22d3ee 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[NARRATION] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #d97706 0%, #f59e0b 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #d97706 0%, #f59e0b 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#f59e0b 0%,#ef4444 33%,#8b5cf6 66%,#22c55e 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,6,12,.98) 30%,#0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[QUOTE] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-blue background: matches
+  Γ£à .sg-diag-gold background: matches
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ£à .top-bar background: matches
+
+[SPOTLIGHT] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: matches
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ£à .top-bar background: matches
+
+[STEPS] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .subtitle-zone background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #059669 0%, #34d399 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #059669 0%, #34d399 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b 0%, #ef4444 33%, #8b5cf6 66%, #22c55e 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[STORY] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ£à .subtitle-zone background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #7c3aed 0%, #a78bfa 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #7c3aed 0%, #a78bfa 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+
+[TECH-BENCHMARK] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #4338ca 0%, #6366f1 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #4338ca 0%, #6366f1 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#818cf8 0%,#22c55e 33%,#f59e0b 66%,#ef4444 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(6,6,14,.98) 30%,#0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[TECH-MODEL] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #7c3aed 0%, #a78bfa 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #7c3aed 0%, #a78bfa 60%, transparent)
+  Γ¥î .sg-diag-gold background:
+     TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+     EFFECTIVE: linear-gradient(135deg, transparent 0%, #8b5cf6 60%, #c4b5fd 100%)
+     (global=linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 10, scoped=linear-gradient(135deg, transparent 0%, #8b5cf6 60%, #c4b5fd)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#a855f7 0%,#6366f1 33%,#06b6d4 66%,#22c55e 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30%,#0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[TECH-RELEASE] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #16a34a 0%, #4ade80 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #16a34a 0%, #4ade80 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#fbbf24 0%,#f59e0b 25%,#a855f7 75%,#6366f1 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,6,12,.98) 30%,#0c0c0f 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[TECH-REPO] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: hex match (format differs)
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #334155 0%, #64748b 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #334155 0%, #64748b 60%, transparent)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#22c55e 0%,#3b82f6 33%,#8b5cf6 66%,#f59e0b 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,10,8,.98) 30%,#0a0f0a 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[TERMINAL] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ¥î .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+     EFFECTIVE: linear-gradient(135deg, #0369a1 0%, #0ea5e9 60%, transparent 100%)
+     (global=none, scoped=linear-gradient(135deg, #0369a1 0%, #0ea5e9 60%, transparent)
+  Γ¥î .sg-diag-gold background:
+     TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+     EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)
+     (global=linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 10, scoped=linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#22c55e 0%,#06b6d4 33%,#a855f7 66%,#f59e0b 100%)
+     EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%,)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(6,10,6,.98) 30%,#0a0f0a 100%)
+     EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg, transparent, rgba(219,234,254,.95) 4)
+
+[TIMELINE] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-blue background: matches
+  Γ£à .sg-diag-gold background: matches
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ£à .top-bar background: matches
+
+[VERDICT] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: matches
+  Γ£à .bottom-bar background: matches
+  Γ£à .subtitle-zone background: matches
+  Γ£à .top-bar background: matches
+
+[VIDEO-SHOWCASE] ΓÇö Γ¥î MISMATCHES
+  Γ£à .frame background: matches
+  Γ£à .sg-diag-gold background: matches
+  ΓÜá∩╕Å  .sg-diag-blue background:
+     TEMPLATE : linear-gradient(135deg,#1d4ed8 0%,#3b82f6 60%,transparent 100%)
+     CSS      : NOT DEFINED (no global or scoped rule)
+  Γ¥î .bottom-bar background:
+     TEMPLATE : linear-gradient(90deg,#ef4444 0%,#f97316 40%,#818cf8 100%)
+     EFFECTIVE: linear-gradient(90deg,#1d4ed8 0%,#3b82f6 40%,#f59e0b 75%,#fcd34d 100%)
+     (global=linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e), scoped=linear-gradient(90deg,#1d4ed8 0%,#3b82f6 40%,#f59e0b 75%,#fc)
+  Γ¥î .subtitle-zone background:
+     TEMPLATE : linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,8,14,.98) 30%,#08080e 100%)
+     EFFECTIVE: linear-gradient(180deg,transparent,rgba(219,234,254,.95) 35%,#bfdbfe 100%)
+     (global=linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(10,6,16,.98) 30, scoped=linear-gradient(180deg,transparent,rgba(219,234,254,.95) 35%)
+  Γ¥î .top-bar background:
+     TEMPLATE : rgba(8,8,14,.85)
+     EFFECTIVE: rgba(255,255,255,.75)
+     (global=none, scoped=rgba(255,255,255,.75))
+
+[VIDEO-SHOWCASE-B2] ΓÇö Γ£à OK
+  Γ£à .frame background: matches
+  Γ£à .bottom-bar background: matches
+
+================================================================================
+SUMMARY: 74 OK, 48 MISMATCHES, 13 skipped (element not in template)
+================================================================================

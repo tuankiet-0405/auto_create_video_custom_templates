@@ -1,4 +1,14 @@
-import "dotenv/config";
+import dotenv from "dotenv";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
+
+// Load .env.local first, then .env as fallback
+const envLocal = join(process.cwd(), ".env.local");
+if (existsSync(envLocal)) {
+  dotenv.config({ path: envLocal });
+} else {
+  dotenv.config();
+}
 
 export type TtsProvider = "lucylab" | "elevenlabs";
 
@@ -87,9 +97,9 @@ export function loadConfig(): Config {
     elevenlabsModelId: process.env.ELEVENLABS_MODEL_ID ?? "eleven_multilingual_v2",
     elevenlabsEndpoint: process.env.ELEVENLABS_ENDPOINT ?? "https://api.elevenlabs.io/v1",
     tiktok: {
-      displayName: process.env.TIKTOK_DISPLAY_NAME ?? "Công nghệ 24h",
-      handle: process.env.TIKTOK_HANDLE ?? "@congnghe24h",
-      followers: process.env.TIKTOK_FOLLOWERS ?? "1.2M followers",
+      displayName: process.env.TIKTOK_DISPLAY_NAME || "Công nghệ 24h",
+      handle: process.env.TIKTOK_HANDLE || "@congnghe24h",
+      followers: process.env.TIKTOK_FOLLOWERS || "1.2M followers",
       avatarUrl: process.env.TIKTOK_AVATAR_URL || undefined,
     },
     ttsConcurrency: intDefault("TTS_CONCURRENCY", 1),

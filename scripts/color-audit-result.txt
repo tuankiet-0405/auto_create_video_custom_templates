@@ -1,0 +1,50 @@
+﻿
+======================================================================
+[CALLOUT]
+  Frame BG    : background: #0c0c0f
+  sg-diag-blue: background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold: background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar  : background: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfd
+  top-bar     : NOT FOUND
+  Hex colors unique to template (missing in styles.css): ['#0d0a14', '#0e0c0f', '#121008', '#1c1917', '#c2410c', '#f97316', '#fb923c', '#fed7aa', '#fff7ed']
+
+======================================================================
+[CLOSE]
+  Frame BG    : background: linear-gradient(165deg, #ffffff 0%, #e8f4fd 40%, #c8e6f8 75%, #a8d4f0 100%)
+  sg-diag-blue: background: linear-gradient(135deg, #0d4a8a 0%, #1a7fd4 55%, #3b9fe8 100%)
+  sg-diag-gold: background: linear-gradient(135deg, transparent 0%, #f5a623 55%, #fcd34d 100%)
+  bottom-bar  : background: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #f5a623 70%, #fcd34d
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(200,230,248,.97) 38%, #a8d
+  top-bar     : background: rgba(255,255,255,.72)
+  Hex colors unique to template (missing in styles.css): ['#0d3b73', '#3b9fe8', '#92580a', '#a8d4f0', '#c8e6f8', '#e8920a', '#e8f4fd']
+
+======================================================================
+[HEADLINE]
+  Frame BG    : background: #0c0c0f
+  sg-diag-blue: background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold: background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar  : background: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfd
+  top-bar     : NOT FOUND
+  Hex colors unique to template (missing in styles.css): ['#0d0a14', '#0e0c0f', '#121008', '#c2410c', '#ea580c', '#f97316', '#fb923c', '#fdba74', '#ffedd5', '#fff7ed']
+
+======================================================================
+[HOOK-CINEMATIC]
+  Frame BG    : background: #080610
+  sg-diag-blue: background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold: background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar  : background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfd
+  top-bar     : NOT FOUND
+  Hex colors unique to template (missing in styles.css): ['#0e0e0e', '#3a3a3a']
+
+======================================================================
+[HOOK-QUESTION]
+  Frame BG    : background: #07080f
+  sg-diag-blue: background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold: background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar  : background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfd
+  top-bar     : NOT FOUND
+  Hex colors unique to template (missing in styles.css): ['#0e0e0e', '#3a3a3a']

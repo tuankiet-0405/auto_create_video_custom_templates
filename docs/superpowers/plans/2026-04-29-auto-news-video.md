@@ -1,6 +1,13 @@
 # Auto News Video Implementation Plan
 
+> ## ⛔ HISTORICAL DOCUMENT — SCHEMA EXAMPLES ARE OUTDATED
+>
+> The `visual` block and old schema shown in Tasks 2-3 of this plan are **SUPERSEDED**.
+> **Do NOT generate script.json using the `visual` block.** Use `templateData` instead.
+> **Authoritative format:** `.claude/skills/create-news-video/SKILL.md`
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+
 
 **Goal:** Build a Claude Code skill + Node CLI that generates 9:16 motion-graphic news videos in Vietnamese from URL or .txt input. Output: `video.mp4` + `voice.mp3` + `script.txt` for CapCut post-processing.
 

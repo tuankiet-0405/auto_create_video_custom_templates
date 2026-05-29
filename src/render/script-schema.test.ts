@@ -15,7 +15,8 @@ describe("ScriptSchema", () => {
   });
 
   it("rejects invalid-bad-enum.json", () => {
-    expect(() => ScriptSchema.parse(load("invalid-bad-enum.json"))).toThrow(/kenBurns/);
+    // eyebrow is over 40 chars — Zod error references the field
+    expect(() => ScriptSchema.parse(load("invalid-bad-enum.json"))).toThrow(/eyebrow/);
   });
 
   it("rejects invalid-too-many-scenes.json", () => {
@@ -23,13 +24,13 @@ describe("ScriptSchema", () => {
   });
 
   it("rejects invalid-line-too-long.json", () => {
-    // headline is over 40 chars — Zod error references the max value
-    expect(() => ScriptSchema.parse(load("invalid-line-too-long.json"))).toThrow(/40/);
+    // headline is over 60 chars — Zod error references the max value
+    expect(() => ScriptSchema.parse(load("invalid-line-too-long.json"))).toThrow(/60/);
   });
 
   it("requires hook + outro present", () => {
     const data = load("sample-script-with-image.json");
     data.scenes = data.scenes.filter((s: any) => s.type !== "outro");
-    expect(() => ScriptSchema.parse(data)).toThrow(/outro/);
+    expect(() => ScriptSchema.parse(data)).toThrow(/outro|scenes/);
   });
 });

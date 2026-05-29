@@ -1,0 +1,493 @@
+{
+  "callout": {
+    "issues": [
+      "subtitle-zone: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #fff7ed 45%, #fed7aa 100%)\n    EFFECTIVE: #08080e",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #dc2626, #ef4444, #f97316, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg,#ef4444 0%,#f97316 40%,#818cf8 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(254,247,237,.95) 40%, #fed7a\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "dynamic-subtitle: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "sg-diag-gold: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "close": {
+    "issues": [],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "sg-diag-blue: ✅ hex match",
+      "sg-diag-gold: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "headline": {
+    "issues": [
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "dynamic-subtitle: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #fff7ed 45%, #ffedd5 100%)\n    EFFECTIVE: #08080e",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(255,247,237,.95) 40%, #ffedd\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "sg-diag-gold: ✅ hex match",
+      "bottom-bar: ✅ hex match"
+    ]
+  },
+  "hook-cinematic": {
+    "issues": [
+      "brand-logo: ❌ MISSING from render function (but in template)",
+      "bottom-bar: ❌ MISSING from render function",
+      "subtitle-zone: ❌ MISSING from render function",
+      "top-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #ffffff 0%, #dbeafe 45%, #bfdbfe 100%)\n    EFFECTIVE: #080610",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "grain: ✅",
+      "bot-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "hook-question": {
+    "issues": [
+      "brand-logo: ❌ MISSING from render function (but in template)",
+      "bottom-bar: ❌ MISSING from render function",
+      "subtitle-zone: ❌ MISSING from render function",
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #ffffff 0%, #dbeafe 45%, #bfdbfe 100%)\n    EFFECTIVE: #07080f",
+      "sg-diag-blue: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)\n    EFFECTIVE: linear-gradient(135deg, #8b5cf6 0%, #a855f7 60%, transparent 100%)",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "grain: ✅",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "hook-stat-punch": {
+    "issues": [
+      "bottom-bar: ❌ MISSING from render function",
+      "subtitle-zone: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #ffffff 0%, #dbeafe 45%, #bfdbfe 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "bot-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "img-anchor": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "dynamic-subtitle: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #f0fdfa 45%, #ccfbf1 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #0f766e, #14b8a6, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(240,253,250,.95) 40%, #ccfbf\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "img-evidence": {
+    "issues": [
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #fff1f2 45%, #fecdd3 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #be123c, #f43f5e, #f97316, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(255,241,242,.95) 40%, #fecdd\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "img-witness": {
+    "issues": [
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #fffbeb 45%, #fef3c7 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #b45309, #d97706, #f59e0b, #fcd34d)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(255,251,235,.95) 40%, #fef3c\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "list": {
+    "issues": [
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "dynamic-subtitle: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #f0fdfa 45%, #ccfbf1 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #0891b2, #22d3ee, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(240,253,250,.95) 40%, #ccfbf\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "narration": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #fefce8 40%, #fef3c7 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #d97706, #f59e0b, #1d4ed8)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(254,243,199,.95) 40%, #fef3c\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "quote": {
+    "issues": [
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "spotlight": {
+    "issues": [
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "steps": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #ecfdf5 45%, #d1fae5 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #059669, #34d399, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(236, 253, 245, .95) 40%, #d1\n    EFFECTIVE: linear-gradient(180deg,transparent,rgba(219,234,254,.95) 35%,#bfdbfe 1"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "story": {
+    "issues": [
+      "subtitle-zone: ❌ MISSING from render function",
+      "top-bar: ❌ MISSING from render function",
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #ede9fe 45%, #ddd6fe 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #7c3aed, #6d28d9, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 1",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(237,233,254,.95) 40%, #ddd6f\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "grain: ✅",
+      "dynamic-subtitle: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "tech-benchmark": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #eef2ff 45%, #e0e7ff 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #4338ca, #6366f1, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg,#818cf8 0%,#22c55e 33%,#f59e0b 66%,#ef4444 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(238,242,255,.95) 40%, #e0e7f\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "tech-model": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #f5f3ff 45%, #ede9fe 100%)\n    EFFECTIVE: #08080e",
+      "bottom-bar: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(90deg, #7c3aed, #a78bfa, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg,#a855f7 0%,#6366f1 33%,#06b6d4 66%,#22c55e 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(245,243,255,.95) 40%, #ede9f\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "sg-diag-gold: ✅ hex match"
+    ]
+  },
+  "tech-release": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #f0fdf4 45%, #dcfce7 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #16a34a, #4ade80, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg,#fbbf24 0%,#f59e0b 25%,#a855f7 75%,#6366f1 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(240,253,244,.95) 40%, #dcfce\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "tech-repo": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #fff 0%, #f8fafc 45%, #f1f5f9 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #334155, #64748b, #f59e0b)\n    EFFECTIVE: linear-gradient(90deg,#22c55e 0%,#3b82f6 33%,#8b5cf6 66%,#f59e0b 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(248,250,252,.95) 40%, #f1f5f\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "terminal": {
+    "issues": [
+      "bot-bar: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #f0f9ff 0%, #e0f2fe 45%, #bae6fd 100%)\n    EFFECTIVE: #08080e",
+      "bottom-bar: color diff\n    TEMPLATE : linear-gradient(90deg, #0369a1, #0ea5e9, #06b6d4)\n    EFFECTIVE: linear-gradient(90deg,#22c55e 0%,#06b6d4 33%,#a855f7 66%,#f59e0b 100%)",
+      "subtitle-zone: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(180deg, transparent, rgba(240,249,255,.95) 40%, #bae6f\n    EFFECTIVE: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbf"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "sg-star: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "sg-diag-gold: ✅ hex match",
+      "bottom-bar: ⚠️ partial hex match"
+    ]
+  },
+  "timeline": {
+    "issues": [
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-blue: ✅",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "sg-diag-blue: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "verdict": {
+    "issues": [
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "sg-diag-gold: ✅",
+      "sg-grid: ✅",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "bottom-bar: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "video-showcase": {
+    "issues": [
+      "sg-diag-blue: ❌ MISSING from render function",
+      "sg-diag-gold: ❌ MISSING from render function",
+      "sg-grid: ❌ MISSING from render function",
+      "frame-bg: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(160deg, #ffffff 0%, #dbeafe 45%, #bfdbfe 100%)\n    EFFECTIVE: #08080e",
+      "sg-diag-gold: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(135deg, transparent 0%, #06b6d4 60%, #67e8f9 100%)",
+      "bottom-bar: ❌ COLOR MISMATCH\n    TEMPLATE : linear-gradient(90deg,#1d4ed8 0%,#3b82f6 40%,#f59e0b 75%,#fcd34d 100%)\n    EFFECTIVE: linear-gradient(90deg,#ef4444 0%,#f97316 40%,#818cf8 100%)"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "bottom-bar: ✅",
+      "subtitle-zone: ✅",
+      "grain: ✅",
+      "top-bar: ✅",
+      "sg-diag-blue: ✅ hex match",
+      "subtitle-zone: ✅ hex match"
+    ]
+  },
+  "video-showcase-B2": {
+    "issues": [
+      "subtitle-zone: ⚠️  render fn has it but template does not"
+    ],
+    "oks": [
+      "brand-logo: ✅ present in both template & render fn",
+      "bottom-bar: ✅",
+      "top-bar: ✅",
+      "frame-bg: ✅ hex match",
+      "bottom-bar: ✅ hex match"
+    ]
+  }
+}

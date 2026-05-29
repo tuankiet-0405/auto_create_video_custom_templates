@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Universal Template System — Preview Gallery (14 templates)</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #080808;
+  color: #fff;
+  font-family: 'Times New Roman', serif;
+  padding: 60px 40px;
+  min-height: 100vh;
+}
+header { text-align: center; margin-bottom: 60px; }
+.sys-title {
+  font-size: 13px; letter-spacing: 8px; color: #f59e0b;
+  text-transform: uppercase; margin-bottom: 16px; font-family: sans-serif; font-weight: 700;
+}
+h1 { font-size: 48px; font-weight: 700; color: #fff; margin-bottom: 12px; letter-spacing: -1px; }
+.sub { font-size: 20px; color: rgba(255,255,255,.4); font-style: italic; }
+
+.design-notes {
+  max-width: 800px; margin: 0 auto 60px;
+  padding: 28px 32px;
+  border: 1px solid rgba(245,158,11,.2);
+  border-left: 3px solid #f59e0b;
+  background: rgba(245,158,11,.04);
+  border-radius: 0 4px 4px 0;
+}
+.design-notes h3 { font-size: 14px; letter-spacing: 4px; color: #f59e0b; text-transform: uppercase; font-family: sans-serif; margin-bottom: 16px; }
+.design-notes ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.design-notes li { font-size: 17px; color: rgba(255,255,255,.7); padding-left: 16px; position: relative; }
+.design-notes li::before { content: '→'; position: absolute; left: 0; color: #f59e0b; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.card { display: flex; flex-direction: column; gap: 12px; }
+.card-label {
+  font-size: 11px; letter-spacing: 4px; color: rgba(255,255,255,.35);
+  text-transform: uppercase; font-family: sans-serif; font-weight: 700;
+}
+.card-title { font-size: 20px; color: #fff; font-weight: 700; }
+.card-desc { font-size: 14px; color: rgba(255,255,255,.4); font-style: italic; line-height: 1.5; }
+.preview-link {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9/16;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.08);
+  transition: border-color .2s, transform .2s;
+  position: relative;
+  background: #0c0c0f;
+}
+.preview-link:hover {
+  border-color: rgba(245,158,11,.4);
+  transform: translateY(-4px);
+}
+.preview-link iframe {
+  width: 1080px; height: 1920px;
+  border: none;
+  transform-origin: top left;
+  pointer-events: none;
+}
+.open-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 20px;
+  border: 1px solid rgba(245,158,11,.3);
+  border-radius: 4px;
+  color: #f59e0b; font-size: 13px; font-family: sans-serif;
+  text-decoration: none; letter-spacing: 2px; font-weight: 600;
+  transition: background .2s;
+}
+.open-btn:hover { background: rgba(245,158,11,.1); }
+
+footer { text-align: center; margin-top: 80px; color: rgba(255,255,255,.2); font-size: 14px; font-family: sans-serif; }
+
+/* ── PATTERN BACKGROUND: Geometric cross-hatch grid ──────── */
+.frame {
+  background:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(rgba(245,158,11,0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245,158,11,0.055) 1px, transparent 1px),
+    #0c0c0f !important;
+  background-size: 30px 30px, 30px 30px, 90px 90px, 90px 90px, 100% 100% !important;
+}
+.frame::after {
+  content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 110%, rgba(245,158,11,0.10) 0%, transparent 65%),
+    radial-gradient(ellipse 40% 30% at 100% 0%,  rgba(245,158,11,0.05) 0%, transparent 60%);
+}
+
+/* ══ SKY GLASS ENHANCED — index.html gallery ══ */
+body {
+  background: linear-gradient(160deg, #ffffff 0%, #dbeafe 50%, #bfdbfe 100%) !important;
+  color: #0f172a !important;
+}
+header { border-bottom: 1px solid rgba(37,99,235,.12) !important; }
+
+/* System title */
+.sys-title { color: #1d4ed8 !important; }
+.sub { color: rgba(15,23,42,.55) !important; }
+.design-notes { color: rgba(15,23,42,.45) !important; border-color: rgba(37,99,235,.15) !important; }
+
+/* Grid cards */
+.card {
+  background: rgba(255,255,255,.72) !important;
+  border-color: rgba(37,99,235,.15) !important;
+  box-shadow: 0 4px 20px rgba(37,99,235,.1) !important;
+}
+.card:hover {
+  border-color: rgba(37,99,235,.4) !important;
+  box-shadow: 0 8px 32px rgba(37,99,235,.2) !important;
+}
+.card-label { color: #1d4ed8 !important; }
+.card-title { color: #0f172a !important; }
+.card-desc  { color: rgba(15,23,42,.55) !important; }
+.preview-link { color: rgba(15,23,42,.4) !important; }
+.preview-link:hover { color: #1d4ed8 !important; }
+
+/* Open button */
+.open-btn {
+  background: rgba(29,78,216,.08) !important;
+  border-color: rgba(29,78,216,.25) !important;
+  color: #1d4ed8 !important;
+}
+.open-btn:hover {
+  background: rgba(29,78,216,.15) !important;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="sys-title">Universal Video Template System</div>
+  <h1>Bộ Template Đa Nội Dung</h1>
+  <p class="sub">17 template · 10 universal + 4 tech + 3 fallback · Amber/Charcoal · 9:16</p>
+</header>
+
+<div class="design-notes">
+  <h3>Triết lý thiết kế</h3>
+  <ul>
+    <li><strong>Content-agnostic:</strong> Không có nhãn "BREAKING NEWS" hay "CÔNG NGHỆ" cứng — mọi label đều do AI điền động</li>
+    <li><strong>Times New Roman:</strong> Font chính cho mọi headline và body — editorial, uy tín, dễ đọc với tiếng Việt</li>
+    <li><strong>Warm Amber #f59e0b:</strong> Accent trung tính — phù hợp cả tin tức, y tế, chiến sự, giải trí, kinh doanh</li>
+    <li><strong>Charcoal #0c0c0f:</strong> Nền tối sâu — không gây mỏi mắt, tạo depth tốt hơn navy cũ</li>
+    <li><strong>Rainbow underline:</strong> 4-color bottom bar — brand identity nhất quán trên mọi template</li>
+  </ul>
+</div>
+
+<div class="grid">
+
+  <div class="card">
+    <div class="card-label">01 — Bắt buộc</div>
+    <div class="card-title">Opener</div>
+    <div class="card-desc">Mở đầu cinematic, curiosity gap, Works cho mọi chủ đề. Thay hook cũ.</div>
+    <a class="preview-link" href="opener.html" target="_blank">
+      <iframe src="opener.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="opener.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">02 — Thông tin</div>
+    <div class="card-title">Headline</div>
+    <div class="card-desc">3 fact boxes. Thay breaking. Works cho news, y tế, thể thao, kinh doanh.</div>
+    <a class="preview-link" href="headline.html" target="_blank">
+      <iframe src="headline.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="headline.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">03 — Số liệu</div>
+    <div class="card-title">Spotlight</div>
+    <div class="card-desc">Con số focal point. Thay split. Mọi stat đều nổi bật trên layout này.</div>
+    <a class="preview-link" href="spotlight.html" target="_blank">
+      <iframe src="spotlight.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="spotlight.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">04 — Danh sách</div>
+    <div class="card-title">List</div>
+    <div class="card-desc">3 điểm đánh số. Thay magazine. Editorial style, số lớn làm accent.</div>
+    <a class="preview-link" href="list.html" target="_blank">
+      <iframe src="list.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="list.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">05 — MỚI</div>
+    <div class="card-title">Story</div>
+    <div class="card-desc">Template mới. Phân tích, tường thuật. 3–4 câu body text. Thay callout khi cần chiều sâu.</div>
+    <a class="preview-link" href="story.html" target="_blank">
+      <iframe src="story.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="story.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">06 — Trích dẫn</div>
+    <div class="card-title">Quote</div>
+    <div class="card-desc">Chuyên gia / người trong cuộc. Centered, giant quotation mark, attribution đầy đủ.</div>
+    <a class="preview-link" href="quote.html" target="_blank">
+      <iframe src="quote.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="quote.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">07 — Thời gian</div>
+    <div class="card-title">Timeline</div>
+    <div class="card-desc">Diễn biến 3 mốc. Active state highlight mốc hiện tại. Cleaner hơn bản cũ.</div>
+    <a class="preview-link" href="timeline.html" target="_blank">
+      <iframe src="timeline.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="timeline.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">08 — Kết luận</div>
+    <div class="card-title">Verdict</div>
+    <div class="card-desc">Đánh giá tổng thể + 3 điểm checklist. Badge icon tuỳ nội dung (✅ ⚠️ 💡).</div>
+    <a class="preview-link" href="verdict.html" target="_blank">
+      <iframe src="verdict.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="verdict.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">09 — Tuyên bố</div>
+    <div class="card-title">Callout</div>
+    <div class="card-desc">1 câu đanh, táo bạo. Counterpoint hoặc đúc kết. Góc khuất bất ngờ.</div>
+    <a class="preview-link" href="callout.html" target="_blank">
+      <iframe src="callout.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="callout.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">10 — Bắt buộc</div>
+    <div class="card-title">Close</div>
+    <div class="card-desc">Outro với channel name + CTA button. Cleaner hơn bản cũ có TikTok card.</div>
+    <a class="preview-link" href="close.html" target="_blank">
+      <iframe src="close.html" style="transform: scale(calc(100% / 1080));" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="close.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">11 — TECH ⚡</div>
+    <div class="card-title">Tech-Repo</div>
+    <div class="card-desc">GitHub repo showcase: path + headline + ⭐/🍴/👁 stats + screenshot card + language bar. Màu xanh lá tech.</div>
+    <a class="preview-link" href="tech-repo.html" target="_blank">
+      <iframe src="tech-repo.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="tech-repo.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">12 — TECH ⚡</div>
+    <div class="card-title">Tech-Benchmark</div>
+    <div class="card-desc">Bar chart so sánh hiệu năng: 5 runtime/model với bar fill động. Screenshot nhỏ bên dưới. Màu indigo.</div>
+    <a class="preview-link" href="tech-benchmark.html" target="_blank">
+      <iframe src="tech-benchmark.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="tech-benchmark.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">13 — TECH ⚡</div>
+    <div class="card-title">Tech-Release</div>
+    <div class="card-desc">Version changelog: số version hero + feat/fix/perf/break items có badge màu + GitHub release screenshot.</div>
+    <a class="preview-link" href="tech-release.html" target="_blank">
+      <iframe src="tech-release.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="tech-release.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">14 — TECH ⚡</div>
+    <div class="card-title">Tech-Model</div>
+    <div class="card-desc">AI model launch: tên model lớn + eval scores grid 2×2 + HuggingFace screenshot card. Màu purple AI.</div>
+    <a class="preview-link" href="tech-model.html" target="_blank">
+      <iframe src="tech-model.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="tech-model.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">15 — FALLBACK 🟡</div>
+    <div class="card-title">Narration</div>
+    <div class="card-desc">Pure text editorial. Fallback tối thượng khi không có template nào phù hợp. Tag + đoạn văn dài + pull-quote highlight + source.</div>
+    <a class="preview-link" href="narration.html" target="_blank">
+      <iframe src="narration.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="narration.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">16 — FALLBACK 🟡</div>
+    <div class="card-title">Steps</div>
+    <div class="card-desc">Process / how-to với các bước đánh số. Active step highlight + progress bar. Dùng cho hướng dẫn, tutorial, quy trình.</div>
+    <a class="preview-link" href="steps.html" target="_blank">
+      <iframe src="steps.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="steps.html" target="_blank">↗ Xem full</a>
+  </div>
+
+  <div class="card">
+    <div class="card-label">17 — FALLBACK 🟡</div>
+    <div class="card-title">Terminal</div>
+    <div class="card-desc">macOS terminal window với syntax highlight (flag/string/output). Callout box bên dưới. Dùng cho cài đặt, demo, code snippet.</div>
+    <a class="preview-link" href="terminal.html" target="_blank">
+      <iframe src="terminal.html" scrolling="no"></iframe>
+    </a>
+    <a class="open-btn" href="terminal.html" target="_blank">↗ Xem full</a>
+  </div>
+
+</div>
+
+<footer>
+  Universal Video Template System · 17 templates (10 universal + 4 tech + 3 fallback) · Amber + Charcoal + Times New Roman<br>
+  Nếu ưng → implement vào <code>src/render/html-composer.ts</code> và <code>styles.css</code>
+</footer>
+
+<script>
+// Auto-scale iframes to fit preview links
+document.querySelectorAll('.preview-link').forEach(link => {
+  const iframe = link.querySelector('iframe');
+  if (!iframe) return;
+  function resize() {
+    const w = link.offsetWidth;
+    const scale = w / 1080;
+    iframe.style.transform = `scale(${scale})`;
+    link.style.height = (1920 * scale) + 'px';
+  }
+  resize();
+  window.addEventListener('resize', resize);
+});
+</script>
+</body>
+</html>

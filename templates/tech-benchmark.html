@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Template: TECH-BENCHMARK</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="scene wrap" data-layout="tech-benchmark">
+  <div class="label">12 — TECH-BENCHMARK · Performance Bar Chart</div>
+  <div class="frame">
+    <div class="grain"></div>
+<div class="sg-diag-blue"></div>
+<div class="sg-diag-gold"></div>
+<svg class="sg-star" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="50,5 61,35 95,35 68,57 79,91 50,70 21,91 32,57 5,35 39,35" fill="#1d4ed8"/>
+</svg>
+<div class="sg-grid"></div>
+    <div class="top-bar">
+      <img class="brand-logo" src="../assets/logo-saoviet.png" alt="Sao Viet">
+      <div class="bench-badge"><span class="bench-icon">📊</span><span class="bench-text">Perf Test</span></div>
+    </div>
+    <div class="bench-header">
+      <div class="bench-tag">So sánh hiệu năng</div>
+      <div class="bench-headline">Bun <em>nhanh hơn 4×</em> so với Node.js trong HTTP throughput</div>
+      <div class="bench-meta">Req/sec · Lower is worse · Test: wrk2 8 threads 400 connections</div>
+    </div>
+    <div class="chart-section">
+      <div class="chart-title">Requests / second (higher = better)</div>
+      <div class="chart-rows">
+        <div class="chart-row">
+          <div class="chart-label">Bun 1.2</div>
+          <div class="bar-track"><div class="bar-fill winner" style="width:100%;background:linear-gradient(90deg,#22c55e,#16a34a)"><span>246,812</span></div></div>
+          <span class="winner-label">🏆</span>
+        </div>
+        <div class="chart-row">
+          <div class="chart-label">Deno 2.0</div>
+          <div class="bar-track"><div class="bar-fill" style="width:70%;background:linear-gradient(90deg,#818cf8,#6366f1)"><span>172,560</span></div></div>
+        </div>
+        <div class="chart-row">
+          <div class="chart-label">Node.js</div>
+          <div class="bar-track"><div class="bar-fill" style="width:40%;background:linear-gradient(90deg,#f59e0b,#d97706)"><span>61,200</span></div></div>
+        </div>
+        <div class="chart-row">
+          <div class="chart-label">Go net/http</div>
+          <div class="bar-track"><div class="bar-fill" style="width:88%;background:linear-gradient(90deg,#06b6d4,#0891b2)"><span>217,000</span></div></div>
+        </div>
+        <div class="chart-row">
+          <div class="chart-label">Rust Axum</div>
+          <div class="bar-track"><div class="bar-fill winner" style="width:95%;background:linear-gradient(90deg,#ef4444,#dc2626)"><span>234,000</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="img-card">
+      <div class="img-chrome">
+        <div class="dot dot-r"></div><div class="dot dot-y"></div><div class="dot dot-g"></div>
+        <div class="url-bar"><span class="url-lock">🔒</span><span class="url-text">bun.sh/blog/bun-v1.2-benchmarks</span></div>
+      </div>
+      <div class="bench-content">
+        <div class="bc-title">Bun 1.2: HTTP throughput 4x faster than Node.js in latest benchmark suite</div>
+        <div class="bc-line f"></div>
+        <div class="bc-line w85"></div>
+        <div class="bc-line w60"></div>
+        <div class="bc-badge-row">
+          <span class="bc-badge" style="background:rgba(34,197,94,.1);color:#22c55e;border:1px solid rgba(34,197,94,.3)">v1.2.0</span>
+          <span class="bc-badge" style="background:rgba(99,102,241,.1);color:#818cf8;border:1px solid rgba(99,102,241,.3)">wrk2</span>
+          <span class="bc-badge" style="background:rgba(245,158,11,.1);color:#f59e0b;border:1px solid rgba(245,158,11,.3)">macOS M3</span>
+        </div>
+      </div>
+    </div>
+    <div class="subtitle-zone"></div>
+    <div class="subtitle-demo">
+      <div class="sub-line">
+        <span class="sub-word">Bun</span>
+        <span class="sub-word hl">nhanh hơn</span>
+        <span class="sub-word active">4 lần</span>
+        <span class="sub-word">so với</span>
+        <span class="sub-word hl">Node.js</span>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</div>
+</body></html>

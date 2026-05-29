@@ -1,0 +1,64 @@
+﻿
+======================================================================
+[NARRATION]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#f59e0b 0%,#ef4444 33%,#8b5cf6 66%,#22c55e 100%)
+  subtitle-zone: background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,6,12,.98) 30%,#0c0c0f 100%)
+  top-bar      : NOT FOUND
+  missing hex  : ['#1c1917', '#fefce8']
+  Key elements:
+    .eyebrow: color:inherit !important
+
+======================================================================
+[QUOTE]
+  frame BG     : background:linear-gradient(160deg,#ffffff 0%,#faf5ff 45%,#ede9fe 100%)
+  sg-diag-blue : background:linear-gradient(135deg,#6d28d9 0%,#a855f7 60%,transparent 100%)
+  sg-diag-gold : background:linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#6d28d9 0%,#a855f7 40%,#f59e0b 75%,#fcd34d 100%)
+  subtitle-zone: background:linear-gradient(180deg,transparent,rgba(245,243,255,.96) 38%,#ede9fe 100%)
+  top-bar      : background:rgba(255,255,255,.72)
+  missing hex  : ['#faf5ff']
+  Key elements:
+    .quote-text: color:#1e1b4b
+    .eyebrow: color:#7c3aed
+
+======================================================================
+[SPOTLIGHT]
+  frame BG     : background:linear-gradient(160deg,#ffffff 0%,#fefce8 45%,#fef3c7 100%)
+  sg-diag-blue : NOT FOUND
+  sg-diag-gold : background:linear-gradient(135deg,transparent 0%,#f59e0b 60%,#fcd34d 100%)
+  bottom-bar   : background:linear-gradient(90deg,#b45309 0%,#d97706 40%,#f59e0b 75%,#fcd34d 100%)
+  subtitle-zone: background:linear-gradient(180deg,transparent,rgba(254,243,199,.96) 38%,#fef3c7 100%)
+  top-bar      : background:rgba(255,255,255,.72)
+  missing hex  : ['#fefce8']
+  Key elements:
+    .sp-tag: color:#92400e | bg:rgba(217,119,6,.08) | border:rgba(217,119,6,.25)
+    .sp-title: color:#1c1407
+
+======================================================================
+[STEPS]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background: linear-gradient(90deg, #f59e0b 0%, #ef4444 33%, #8b5cf6 66%, #22c55e 100%)
+  subtitle-zone: background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(8, 6, 12, .98) 30%, #0c0c0f 
+  top-bar      : NOT FOUND
+  missing hex  : ['#047857', '#064e3b', '#34d399', '#6ee7b7', '#d1fae5', '#ecfdf5']
+  Key elements:
+    .step-num: color:#f59e0b | bg:rgba(245, 158, 11, .12) | border:rgba(245, 158, 11, .4)
+    .step-title: color:#064e3b !important
+    .steps-tag: color:#f59e0b
+
+======================================================================
+[STORY]
+  frame BG     : background: #0c0c0f
+  sg-diag-blue : background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+  sg-diag-gold : background: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+  bottom-bar   : background: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+  subtitle-zone: background: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%) 
+  top-bar      : NOT FOUND
+  missing hex  : ['#c4b5fd', '#ddd6fe']
+  Key elements:
+    .body-text: color:rgba(255,255,255,.68)

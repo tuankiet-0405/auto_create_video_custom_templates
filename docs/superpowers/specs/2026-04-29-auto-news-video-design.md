@@ -1,7 +1,19 @@
 # Auto News Video — Design Specification
 
+> ## ⛔ DEPRECATED — DO NOT USE THIS FILE FOR SCRIPT GENERATION
+>
+> **This spec is OUTDATED.** The `visual` block described in Section 4 has been **removed from the schema**.
+>
+> **The authoritative source for script.json format is:**
+> **`.claude/skills/create-news-video/SKILL.md`**
+>
+> All new scripts MUST use `templateData` (not `visual`). Available templates:
+> `hook`, `split`, `magazine`, `breaking`, `timeline`, `quote`, `verdict`, `stat-hero`, `feature-list`, `comparison`, `callout`, `outro`
+>
+> This file is kept for historical reference only.
+
 **Date:** 2026-04-29
-**Status:** Approved (MVP)
+**Status:** ~~Approved (MVP)~~ **SUPERSEDED — see SKILL.md**
 **Channel:** Công nghệ 24h
 
 ---

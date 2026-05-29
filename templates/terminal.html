@@ -1,0 +1,81 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Template: TERMINAL</title>
+<link rel="stylesheet" href="styles.css"></head><body>
+<div class="scene wrap" data-layout="terminal">
+  <div class="label">17 — TERMINAL · Code / Command / Install Scene</div>
+  <div class="frame">
+    <div class="grain"></div>
+<div class="sg-diag-blue"></div>
+<div class="sg-diag-gold"></div>
+<svg class="sg-star" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <polygon points="50,5 61,35 95,35 68,57 79,91 50,70 21,91 32,57 5,35 39,35" fill="#1d4ed8"/>
+</svg>
+<div class="sg-grid"></div>
+
+    <div class="top-bar">
+      <img class="brand-logo" src="../assets/logo-saoviet.png" alt="Sao Viet">
+      <div class="terminal-badge"><div class="term-cursor"></div><span class="term-badge-text">Live</span></div>
+    </div>
+
+    <div class="header">
+      <div class="term-tag">Cài đặt</div>
+      <div class="term-headline">Chỉ <em>2 lệnh</em> để chạy<br>Bun trong dự án của bạn</div>
+      <div class="term-sub">Không cần Node.js, không cần config phức tạp</div>
+    </div>
+
+    <div class="terminal-window">
+      <div class="term-titlebar">
+        <div class="tdot tdot-r"></div><div class="tdot tdot-y"></div><div class="tdot tdot-g"></div>
+        <div class="term-title-text">~/projects/my-app — zsh</div>
+      </div>
+      <div class="term-body">
+
+        <!-- Command 1 -->
+        <div class="tline">
+          <span class="tline-prompt">❯</span>
+          <span class="tline-cmd">curl <span class="flag">-fsSL</span> <span class="str">https://bun.sh/install</span> | bash</span>
+        </div>
+        <div class="tline tline-out info">Downloading Bun v1.2.0...</div>
+        <div class="tline tline-out success">✓ Bun installed to ~/.bun/bin/bun</div>
+        <div class="tline tline-out dim">Added to PATH in ~/.zshrc</div>
+
+        <div class="tline-blank"></div>
+
+        <!-- Command 2 -->
+        <div class="tline">
+          <span class="tline-prompt">❯</span>
+          <span class="tline-cmd">bun <span class="flag">run</span> <span class="str">index.ts</span></span>
+        </div>
+        <div class="tline tline-out success">✓ Server running on http://localhost:3000</div>
+        <div class="tline tline-out info">  Listening on 0.0.0.0:3000</div>
+        <div class="tline tline-out dim">  Hot reload enabled</div>
+
+        <div class="tline-blank"></div>
+
+        <!-- Active cursor -->
+        <div class="tline tline-cursor">
+          <span class="tline-prompt">❯</span>
+          <span class="tline-cmd"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Callout below terminal — optional context -->
+    <div class="callout-box" style="top:566px;">
+      <div class="callout-label">Kết quả</div>
+      <div class="callout-text"><strong>246.000 req/s</strong> — nhanh hơn Node.js 4× với cùng đoạn code</div>
+    </div>
+
+    <div class="subtitle-zone"></div>
+    <div class="subtitle-demo">
+      <div class="sub-line">
+        <span class="sub-word">chỉ</span>
+        <span class="sub-word hl">2 lệnh</span>
+        <span class="sub-word active">là</span>
+        <span class="sub-word active">xong</span>
+        <span class="sub-word hl">hoàn toàn</span>
+      </div>
+    </div>
+    <div class="bottom-bar"></div>
+  </div>
+</div>
+</body></html>

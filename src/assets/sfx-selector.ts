@@ -51,12 +51,27 @@ export function indexSfxLibrary(sfxDir: string): SfxIndex {
  * Pipeline tries the first; if empty in index, falls through to next.
  */
 export const TEMPLATE_TO_CATEGORY: Record<string, string[]> = {
-  hook:           ["transition", "cinematic"],          // dramatic entrance
+  // ── Hook variants (scene type=hook) ─────────────────────────────────────
+  "hook-cinematic":  ["cinematic", "alert"],            // breaking/drama — heavy cinematic hit
+  "hook-stat":       ["emphasis", "cinematic"],         // big number reveal — bell/hit
+  "hook-question":   ["reveal", "drumroll"],            // curiosity / explainer — reveal/suspense
+
   comparison:     ["transition", "emphasis"],           // side-by-side reveal
   "stat-hero":    ["emphasis", "success"],              // number reveal — bell/chime
   "feature-list": ["transition", "emphasis"],           // bullets pop in
   callout:        ["alert", "drumroll"],                // important — warning
   outro:          ["outro", "success"],                 // ending signature
+  // ── New templates ────────────────────────────────────────────
+  split:          ["emphasis", "cinematic"],            // big stat reveal
+  magazine:       ["transition", "emphasis"],           // numbered list pop
+  breaking:       ["alert", "cinematic"],               // urgent alert
+  timeline:       ["transition", "drumroll"],           // chronological reveal
+  quote:          ["emphasis", "reveal"],               // notable quote
+  verdict:        ["success", "emphasis"],              // conclusion/wrap-up
+  // ── Screenshot / image templates ─────────────────────────────
+  "img-anchor":   ["emphasis", "transition"],          // citation card reveal
+  "img-evidence": ["success", "emphasis"],             // stat with source
+  "img-witness":  ["cinematic", "drumroll"],           // full-bleed visual punch
 };
 
 /**

@@ -1,0 +1,223 @@
+﻿===========================================================================
+TEMPLATE                  ELEMENT            STATUS DETAIL
+===========================================================================
+callout                   .frame             Γ¥î  tmpl=#0c0c0f  css=linear-gradient(135deg, #0c0c0f 0%,
+callout                   .sg-diag-blue      Γ¥î  tmpl=linear-gradient(135deg, #1d4ed8 0%,  css=linear-gradient(135deg, #dc2626 0%,
+callout                   .sg-diag-gold      Γ¥î  tmpl=linear-gradient(135deg, transparent  css=linear-gradient(135deg, transparent
+callout                   .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #dc2626, #ef
+callout                   .subtitle-zone     Γ¥î  tmpl=linear-gradient(180deg, transparent  css=linear-gradient(180deg, transparent
+close                     .frame             Γ£à  linear-gradient(165deg, #ffffff 0%, #e8f4fd 40%, #c8e6f
+close                     .sg-diag-blue      Γ£à  linear-gradient(135deg, #0d4a8a 0%, #1a7fd4 55%, #3b9fe
+close                     .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f5a623 55%, #f
+close                     .bottom-bar        Γ£à  linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #f5a623
+close                     .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(200,230,248,.
+close                     .top-bar           Γ£à  rgba(255,255,255,.72)
+headline                  .frame             Γ£à  #0c0c0f
+headline                  .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+headline                  .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+headline                  .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #0d4a8a 0%, 
+headline                  .subtitle-zone     Γ¥î  tmpl=linear-gradient(180deg, transparent  css=linear-gradient(180deg, transparent
+hook-cinematic            .frame             Γ£à  #080610
+hook-cinematic            .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+hook-cinematic            .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+hook-cinematic            .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #1d4ed8 0%,   css=linear-gradient(90deg, #0d4a8a 0%, 
+hook-cinematic            .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+hook-question             .frame             Γ¥î  tmpl=#07080f  css=radial-gradient(ellipse 110% 65% at
+hook-question             .sg-diag-blue      Γ¥î  tmpl=linear-gradient(135deg, #1d4ed8 0%,  css=linear-gradient(135deg, #8b5cf6 0%,
+hook-question             .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+hook-question             .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #1d4ed8 0%,   css=linear-gradient(90deg, #0d4a8a 0%, 
+hook-question             .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+hook-stat-punch           .frame             Γ£à  #0c0c0f
+hook-stat-punch           .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+hook-stat-punch           .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+hook-stat-punch           .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #1d4ed8 0%,   css=linear-gradient(90deg, #0d4a8a 0%, 
+hook-stat-punch           .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+hook-stat-punch           .top-bar           Γ£à  linear-gradient(90deg, #f59e0b 0%, #ef4444 35%, #8b5cf6
+img-anchor                .frame             Γ£à  #0c0c0f
+img-anchor                .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+img-anchor                .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+img-anchor                .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b 0%,   css=linear-gradient(90deg, #0d4a8a 0%, 
+img-anchor                .subtitle-zone     Γ¥î  tmpl=linear-gradient(180deg, rgba(0,0,0,  css=linear-gradient(180deg, transparent
+img-evidence              .frame             Γ£à  #0c0c0f
+img-evidence              .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+img-evidence              .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+img-evidence              .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #0d4a8a 0%, 
+img-evidence              .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+img-witness               .frame             Γ£à  #0c0c0f
+img-witness               .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+img-witness               .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+img-witness               .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #0d4a8a 0%, 
+img-witness               .subtitle-zone     Γ£à  linear-gradient(180deg, transparent 0%, rgba(0,0,0,.85)
+list                      .frame             Γ£à  #0c0c0f
+list                      .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+list                      .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+list                      .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #0d4a8a 0%, 
+list                      .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+narration                 .frame             Γ£à  #0c0c0f
+narration                 .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+narration                 .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+narration                 .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg,#f59e0b 0%,#e  css=linear-gradient(90deg, #0d4a8a 0%, 
+narration                 .subtitle-zone     Γ¥î  tmpl=linear-gradient(180deg,rgba(0,0,0,0  css=linear-gradient(180deg, transparent
+quote                     .frame             ΓÜá∩╕Å   same hexes, formatting differs
+quote                     .sg-diag-blue      ΓÜá∩╕Å   same hexes, formatting differs
+quote                     .sg-diag-gold      ΓÜá∩╕Å   same hexes, formatting differs
+quote                     .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+quote                     .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+quote                     .top-bar           Γ£à  rgba(255,255,255,.72)
+spotlight                 .frame             ΓÜá∩╕Å   same hexes, formatting differs
+spotlight                 .sg-diag-gold      ΓÜá∩╕Å   same hexes, formatting differs
+spotlight                 .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+spotlight                 .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+spotlight                 .top-bar           Γ£à  rgba(255,255,255,.72)
+steps                     .frame             Γ£à  #0c0c0f
+steps                     .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+steps                     .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+steps                     .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b 0%,   css=linear-gradient(90deg, #0d4a8a 0%, 
+steps                     .subtitle-zone     Γ¥î  tmpl=linear-gradient(180deg, rgba(0, 0,   css=linear-gradient(180deg, transparent
+story                     .frame             Γ£à  #0c0c0f
+story                     .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+story                     .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+story                     .bottom-bar        Γ¥î  tmpl=linear-gradient(90deg, #f59e0b, #ef  css=linear-gradient(90deg, #0d4a8a 0%, 
+story                     .subtitle-zone     Γ£à  linear-gradient(180deg, transparent, rgba(219,234,254,.
+tech-benchmark            .frame             Γ£à  #0c0c0f
+tech-benchmark            .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+tech-benchmark            .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+tech-benchmark            .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+tech-benchmark            .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+tech-model                .frame             Γ£à  #0c0c0f
+tech-model                .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+tech-model                .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+tech-model                .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+tech-model                .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+tech-release              .frame             Γ£à  #0c0c0f
+tech-release              .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+tech-release              .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+tech-release              .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+tech-release              .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+tech-repo                 .frame             Γ£à  #0c0c0f
+tech-repo                 .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+tech-repo                 .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+tech-repo                 .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+tech-repo                 .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+terminal                  .frame             Γ£à  #0c0c0f
+terminal                  .sg-diag-blue      Γ£à  linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transp
+terminal                  .sg-diag-gold      Γ£à  linear-gradient(135deg, transparent 0%, #f59e0b 60%, #f
+terminal                  .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+terminal                  .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .frame             ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .sg-diag-blue      ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .sg-diag-gold      ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+timeline                  .top-bar           Γ£à  rgba(255,255,255,.72)
+verdict                   .frame             ΓÜá∩╕Å   same hexes, formatting differs
+verdict                   .sg-diag-gold      ΓÜá∩╕Å   same hexes, formatting differs
+verdict                   .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+verdict                   .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+verdict                   .top-bar           Γ£à  rgba(255,255,255,.72)
+video-showcase            .frame             Γ£à  #08080e
+video-showcase            .sg-diag-blue      ΓÜá∩╕Å   same hexes, formatting differs
+video-showcase            .sg-diag-gold      ΓÜá∩╕Å   same hexes, formatting differs
+video-showcase            .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+video-showcase            .subtitle-zone     ΓÜá∩╕Å   same hexes, formatting differs
+video-showcase            .top-bar           Γ¥î  tmpl=rgba(8,8,14,.85)  css=linear-gradient(90deg, #f59e0b 0%, 
+video-showcase-B2         .frame             Γ£à  linear-gradient(160deg, #ffffff 0%, #dbeafe 40%, #bfdbf
+video-showcase-B2         .bottom-bar        ΓÜá∩╕Å   same hexes, formatting differs
+===========================================================================
+
+SUMMARY: 99/122 pass  |  23 mismatches
+
+===========================================================================
+MISMATCHES TO FIX:
+
+  [callout] .frame
+    Template: #0c0c0f
+    styles.css: linear-gradient(135deg, #0c0c0f 0%, #121008 20%, rgba(245,158,11,.07) 35%, #0e0c
+
+  [callout] .sg-diag-blue
+    Template: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+    styles.css: linear-gradient(135deg, #dc2626 0%, #ef4444 60%, transparent 100%)
+
+  [callout] .sg-diag-gold
+    Template: linear-gradient(135deg, transparent 0%, #f59e0b 60%, #fcd34d 100%)
+    styles.css: linear-gradient(135deg, transparent 0%, #f97316 60%, #fb923c 100%)
+
+  [callout] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #dc2626, #ef4444, #f97316, #f59e0b)
+
+  [callout] .subtitle-zone
+    Template: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+    styles.css: linear-gradient(180deg, transparent, rgba(254,247,237,.95) 40%, #fed7aa 100%)
+
+  [headline] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [headline] .subtitle-zone
+    Template: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+    styles.css: linear-gradient(180deg, transparent, rgba(255,237,213,.97) 38%, #ffedd5 100%)
+
+  [hook-cinematic] .bottom-bar
+    Template: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [hook-question] .frame
+    Template: #07080f
+    styles.css: radial-gradient(ellipse 110% 65% at 50% -5%, rgba(139,92,246,.18) 0%, transparen
+
+  [hook-question] .sg-diag-blue
+    Template: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 60%, transparent 100%)
+    styles.css: linear-gradient(135deg, #8b5cf6 0%, #a855f7 60%, transparent 100%)
+
+  [hook-question] .bottom-bar
+    Template: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [hook-stat-punch] .bottom-bar
+    Template: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 40%, #f59e0b 75%, #fcd34d 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [img-anchor] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b 0%, #ef4444 33%, #8b5cf6 66%, #22c55e 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [img-anchor] .subtitle-zone
+    Template: linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(8,6,16,.98) 30%, #0c0c0f 100%)
+    styles.css: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+
+  [img-evidence] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [img-witness] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [list] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [narration] .bottom-bar
+    Template: linear-gradient(90deg,#f59e0b 0%,#ef4444 33%,#8b5cf6 66%,#22c55e 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [narration] .subtitle-zone
+    Template: linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(8,6,12,.98) 30%,#0c0c0f 100%)
+    styles.css: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+
+  [steps] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b 0%, #ef4444 33%, #8b5cf6 66%, #22c55e 100%)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [steps] .subtitle-zone
+    Template: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(8, 6, 12, .98) 30%, #0c0c0f 10
+    styles.css: linear-gradient(180deg, transparent, rgba(219,234,254,.95) 40%, #bfdbfe 100%)
+
+  [story] .bottom-bar
+    Template: linear-gradient(90deg, #f59e0b, #ef4444, #8b5cf6, #22c55e)
+    styles.css: linear-gradient(90deg, #0d4a8a 0%, #1a7fd4 35%, #3b82f6 65%, #f5a623 100%)
+
+  [video-showcase] .top-bar
+    Template: rgba(8,8,14,.85)
+    styles.css: linear-gradient(90deg, #f59e0b 0%, #ef4444 35%, #8b5cf6 65%, #22c55e 100%)
